@@ -1,0 +1,24 @@
+[
+  {"question": "How many systematic literature reviews are in the final data analysis sample?", "filename": "pdf4testing.pdf", "pages": [1, 3, 4]},
+  {"question": "What do the variables NoRP and RPC measure?", "filename": "pdf4testing.pdf", "pages": [3]},
+  {"question": "Which journal published the most systematic literature reviews in the sample?", "filename": "pdf4testing.pdf", "pages": [3]},
+  {"question": "Which years did the review with the longest review period cover?", "filename": "pdf4testing.pdf", "pages": [4]},
+  {"question": "What future work do the authors propose?", "filename": "pdf4testing.pdf", "pages": [6]},
+  {"question": "Which universities are the authors affiliated with?", "filename": "pdf4testing.pdf", "pages": [1]},
+  {"question": "Which database was used to search for the reviews?", "filename": "pdf4testing.pdf", "pages": [2, 3]},
+
+  {"question": "How are the singular values of A related to the eigenvalues of A transpose A?", "filename": "SVD.pdf", "pages": [8]},
+  {"question": "What is the reduced SVD?", "filename": "SVD.pdf", "pages": [2, 3]},
+  {"question": "How is the existence of the SVD proved?", "filename": "SVD.pdf", "pages": [3]},
+  {"question": "Why is the matrix first reduced to bidiagonal form when computing the SVD?", "filename": "SVD.pdf", "pages": [8]},
+  {"question": "What bases does the SVD give for the four fundamental subspaces?", "filename": "SVD.pdf", "pages": [1, 8]},
+
+  {"question": "How many database services does AWS offer?", "filename": "awsgsg-intro.pdf", "pages": [5]},
+  {"question": "Is there a charge for an empty Amazon S3 bucket?", "filename": "awsgsg-intro.pdf", "pages": [26]},
+  {"question": "How many GET requests does the free usage tier include for Amazon S3?", "filename": "awsgsg-intro.pdf", "pages": [6, 7, 24]},
+  {"question": "How do I create a billing alert?", "filename": "awsgsg-intro.pdf", "pages": [14, 16, 17, 18, 19]},
+  {"question": "Which services can I use to host a static website?", "filename": "awsgsg-intro.pdf", "pages": [7]},
+  {"question": "Which service provides a NoSQL database?", "filename": "awsgsg-intro.pdf", "pages": [10]},
+  {"question": "What tools can I use to interact with AWS?", "filename": "awsgsg-intro.pdf", "pages": [30, 31]},
+  {"question": "What is a key pair used for when launching a virtual server?", "filename": "awsgsg-intro.pdf", "pages": [26, 27]}
+]
